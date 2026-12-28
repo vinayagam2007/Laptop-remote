@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Voice Laptop Controller",
+    "slug": "laptop-voice-control",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.laptopvoice",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Laptop Voice needs the microphone to hear your commands.",
+        "NSSpeechRecognitionUsageDescription": "Laptop Voice converts your speech into commands.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.example.laptopvoice",
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-speech-recognition",
+      "./plugins/withCleartextTraffic.js"
+    ]
+  }
+}
